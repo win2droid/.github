@@ -45,4 +45,4 @@ The repositories currently establish the initial architecture, documentation and
 
 ## Contact and security
 
-Use GitHub Issues or Discussions for general project questions. For responsible vulnerability reports, use GitHub's private reporting on the relevant repository once it is enabled. Do not post private uploads, malware samples, credentials or personal diagnostic logs in public issues.
+Use GitHub Issues or Discussions for general project questions. For responsible vulnerability reports, use GitHub's private vulnerability reporting on the relevant public repository. Do not post private uploads, malware samples, credentials or personal diagnostic logs in public issues.
